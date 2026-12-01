@@ -1,0 +1,74 @@
+  project:
+  render:
+    - practica3.qmd
+
+bibliography: bibliografia/referencias.bib
+csl: bibliografia/ieee.csl
+link-citations: true
+
+lang: es
+papersize: a4
+geometry:
+  - top=2.5cm
+  - bottom=2.5cm
+  - left=2.5cm
+  - right=2cm
+toc: true # Table Of Contents
+number-sections: true
+format:
+  pdf:
+    documentclass: scrartcl
+    fontsize: 12pt
+    mainfont: "Times New Roman" # Para el cuerpo del texto, scratcl lo aplica automáticamente
+    sansfont: "Arial" # Para los títulos y secciones, scratcl lo aplica automáticamente
+    monofont: "Consolas" # Para bloques de código y comandos inline
+    monofontoptions: "Scale=MatchLowercase" # Para justar automáticamente el tamaño visual de la fuente monoespaciada
+    linestretch: 1.15
+    linkcolor: NavyBlue
+    urlcolor: NavyBlue
+    include-in-header:
+      text: |
+        \makeatletter
+        \renewcommand{\maketitle}{%
+          \sffamily
+          \noindent{\color{NavyBlue}\bfseries\small UNIVERSIDAD DE LAS PALMAS DE GRAN CANARIA}\\[0.15cm]
+          {\color{black!65}\footnotesize Escuela de Ingeniería de Telecomunicación y Electrónica (EITE)}\\[0.3cm]
+          {\color{NavyBlue}\rule{\linewidth}{2.5pt}}
+
+          \vspace{2.8cm}
+
+          \noindent{\color{NavyBlue}\bfseries\large PRÁCTICA DE LABORATORIO · DOCS AS CODE}\\[0.5cm]
+          {\Huge\bfseries \@title \par}
+          \vspace{0.4cm}
+          {\Large\color{black!75} \@subtitle \par}
+          \vspace{0.7cm}
+          {\color{NavyBlue}\rule{4.5cm}{1.8pt}}
+
+          \vspace{2cm}
+
+          
+          
+
+          \vfill
+
+          {\color{NavyBlue}\rule{\linewidth}{0.8pt}}\\[0.35cm]
+          \noindent\textbf{Profesor:} \@author \\[0.15cm]
+          {\small\color{black!65} Proyectos de Ingeniería Eléctrica y Electrónica (4º GITT) \hfill Curso 2026--2027}
+        }
+        \makeatother
+        \let\oldtableofcontents\tableofcontents
+        \renewcommand{\tableofcontents}{\thispagestyle{empty}\newpage\oldtableofcontents}
+        \AddToHook{cmd/section/before}{\clearpage}
+  html: 
+    #toc: true # Table Of Contents
+    embed-resources: true
+    toc-location: left
+    theme: cosmo
+    smooth-scroll: true
+    link-external-newwindow: true
+
+
+crossref:
+  eq-prefix: ""
+  fig-prefix: "Figura"
+  tbl-prefix: "Tabla"

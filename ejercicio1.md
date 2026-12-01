@@ -32,4 +32,13 @@ GND ).
 ## Referencias y esquema
 Para consultar el mapa completo de pines y registros, revisa la [documentación oficial de Espressif](https://documentation.espressif.com/en/documentList?eol=false).
 
-![Diagrama de bloques del nodo IoT — Arquitectura del sistema](/U:/pr3_alexia/nodo_iot.jpg "nodo_iot")
+![Diagrama de bloques del nodo IoT — Arquitectura del sistema](nodo_iot.jpg "nodo_iot")
+
+## Modelado matemático y balance energético
+Para dimensionar correctamente la etapa de alimentación y verificar en laboratorio que el nodo supera el año de autonomía sin mantenimiento, es necesario formular las relaciones analíticas que gobiernan su consumo eléctrico, la estabilidad de la tensión regulada, el alcance radioeléctrico y el procesado de las medidas ambientales.
+
+### Carga eléctrica consumida por el ciclo de operación
+Dado que el microcontrolador alterna periódicamente entre los estados de *Deep Sleep*, lectura de sensores por bus I2C y transmisión RF durante un periodo total T = 3600 s, la carga eléctrica acumulada en cada ciclo se obtiene integrando la corriente instantánea i(t) y discretizándola según los tres modos del perfil de consumo:
+
+
+
