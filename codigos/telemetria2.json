@@ -1,0 +1,12 @@
+{
+    "nodo_id": "NODO-TELEMETRIA-01",
+    "ubicacion": "Laboratorio de Electrónica",
+    "activo": true,
+    "bateria_v": 3.72,
+    "medidas": {
+    "temperatura_c": 23.4,
+    "humedad_rel": 58.1,
+    "historial_5min": [23.1, 23.2, 23.4]
+},
+    "fallo_sensor": null
+}
