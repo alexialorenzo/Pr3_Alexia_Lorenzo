@@ -22,14 +22,14 @@ number-sections: true
 format:
   pdf:
     documentclass: scrartcl
-    fontsize: 12pt
+    fontsize: 9pt
     mainfont: "Times New Roman" # Para el cuerpo del texto, scratcl lo aplica automáticamente
     sansfont: "Arial" # Para los títulos y secciones, scratcl lo aplica automáticamente
     monofont: "Consolas" # Para bloques de código y comandos inline
     monofontoptions: "Scale=MatchLowercase" # Para justar automáticamente el tamaño visual de la fuente monoespaciada
     linestretch: 1.15
-    linkcolor: NavyBlue
-    urlcolor: NavyBlue
+    linkcolor: Maroon
+    urlcolor: Maroon
     include-in-header:
       text: |
         \makeatletter
