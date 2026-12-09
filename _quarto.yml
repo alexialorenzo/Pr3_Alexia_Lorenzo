@@ -1,10 +1,14 @@
-  project:
+project:
   render:
-    - practica3.qmd
+    - ejercicio1.md
+    - ejercicio2.md
+    - ejercicio3.md
+    - ejercicio4.md
 
-bibliography: bibliografia/referencias.bib
-csl: bibliografia/ieee.csl
-link-citations: true
+# no tengo nada de bibliografia en este proyecto
+#bibliography: bibliografia/referencias.bib
+#csl: bibliografia/ieee.csl
+#link-citations: true
 
 lang: es
 papersize: a4
